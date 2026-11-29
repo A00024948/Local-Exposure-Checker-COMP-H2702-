@@ -1,0 +1,5 @@
+These libraries are needed:
+
+socket
+datetime
+requests
